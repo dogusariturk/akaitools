@@ -1,13 +1,5 @@
 # Installation & Quick Start
 
-## Requirements
-
-- Python **3.10** or newer
-- NumPy ≥ 1.26
-- pandas ≥ 2.0
-- Matplotlib ≥ 3.8
-- Typer ≥ 0.12
-
 ## Install
 
 === "uv (recommended)"
