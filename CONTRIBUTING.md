@@ -34,7 +34,7 @@ uv run prek install
 uv run pytest tests/ -v
 ```
 
-Tests run against Python 3.10 through 3.14 in CI (see `.github/workflows/tests.yml`); running locally on whatever interpreter `uv` picks up is fine.
+Tests run against Python 3.12 through 3.14 in CI (see `.github/workflows/tests.yml`); running locally on whatever interpreter `uv` picks up is fine.
 
 ### Linting, formatting, and type checking
 
