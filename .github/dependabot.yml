@@ -6,12 +6,6 @@ updates:
       interval: "monthly"
     assignees:
       - "dogusariturk"
-  - package-ecosystem: "pip"
-    directory: "/"
-    schedule:
-      interval: "monthly"
-    assignees:
-      - "dogusariturk"
   - package-ecosystem: "github-actions"
     directory: "/"
     schedule:
