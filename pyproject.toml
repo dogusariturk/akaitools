@@ -43,7 +43,7 @@ akaitools = "akaitools.cli:main"
 dev = [
     "prek>=0.6.1",
     "pytest>=9.0.2",
-    "ruff>=0.16.9",
+    "ruff>=0.17.8",
     "ty>=0.0.94",
 ]
 
