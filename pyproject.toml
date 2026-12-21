@@ -42,7 +42,7 @@ akaitools = "akaitools.cli:main"
 [dependency-groups]
 dev = [
     "prek>=0.6.1",
-    "pytest>=9.0.2",
+    "pytest>=9.2.0",
     "ruff>=0.17.8",
     "ty>=0.0.94",
 ]
